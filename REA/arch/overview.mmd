@@ -1,0 +1,39 @@
+graph TD
+  subgraph Shell["pixcake.exe（VMProtect）"]
+    UI["主界面 / Web 前端（Resources/www，CDP 9004）"]
+    MCP["PixCakeMcpServer（命名管道 \\\\.\\pipe\\pixcake-mcp）"]
+  end
+
+  MCPEXE["pixcake-mcp.exe（stdio ↔ 管道桥）"]
+
+  subgraph Worker["pix-worker.exe（Virbox）"]
+    PIX["PixCookEngine（效果链 / 渲染）"]
+    MEM["PixMemoryEncryptOrDecrypt<br/>seed = FNV-1a 64(key)<br/>MT19937-64 → 512 B XOR → 块级调度（XOR/交换）"]
+  end
+
+  subgraph Res["资源层"]
+    PIXCOOK["Resources/pixcook 2.06 GB<br/>3123 个头块 / 2087 数字 ID"]
+    RCC["Qt rcc（751 + 3938 节点）"]
+    SHADER["glsl 811 shader / 831 effect.json"]
+  end
+
+  subgraph Net["网络层"]
+    API["业务 API：18 主机 / 74 路径"]
+    OSS["OSS 分片上传"]
+  end
+
+  subgraph Mobile["Android 2.1.0"]
+    TS["assets/ts_resources 1391 条"]
+    SO["libPixCookNative.so（Virbox 部分虚拟化）"]
+  end
+
+  MCPEXE --> MCP
+  UI --> PIX
+  PIX --> MEM
+  MEM --> PIXCOOK
+  PIX --> SHADER
+  UI --> RCC
+  UI --> API
+  API --> OSS
+  TS -. 同 ID 逐字节一致 .-> PIXCOOK
+  SO -. 同一算法，可反汇编 .-> MEM

@@ -1,0 +1,177 @@
+﻿{
+    "generated":  "2026-11-03 18:52:06",
+    "root":  "d:\\programss\\REA\\tools",
+    "total_size_gb":  4.93,
+    "items":  [
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\pyenv",
+                      "name":  "python-venv",
+                      "version":  "3.13.12",
+                      "note":  "pefile/lief/capstone/androguard/frida/mitmproxy/apkid/objection/jnitrace 等"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\jadx\\jadx-gui-1.5.6.exe",
+                      "name":  "jadx",
+                      "version":  "1.5.6",
+                      "note":  "GUI 版"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\bin\\apktool.bat",
+                      "name":  "apktool",
+                      "version":  "3.0.3",
+                      "note":  "jar 3.0.3"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\ghidra\\ghidra_12.2_PUBLIC",
+                      "name":  "ghidra",
+                      "version":  "12.2",
+                      "note":  "headless 冒烟通过"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\jdk25",
+                      "name":  "jdk25",
+                      "version":  "25.0.5",
+                      "note":  "Ghidra 12.2 要求 JDK25+"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\jdk21",
+                      "name":  "jdk21",
+                      "version":  "21.0.13",
+                      "note":  "备用"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\x64dbg\\release\\x64\\x64dbg.exe",
+                      "name":  "x64dbg",
+                      "version":  "0.0.2.5",
+                      "note":  "snapshot"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\scyllahide",
+                      "name":  "scyllahide",
+                      "version":  "latest",
+                      "note":  "插件已复制到 x64dbg plugins"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\die\\die.exe",
+                      "name":  "die",
+                      "version":  "3.10",
+                      "note":  "Detect It Easy portable"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\imhex\\imhex.exe",
+                      "name":  "imhex",
+                      "version":  "latest",
+                      "note":  ""
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\pe-sieve\\pe-sieve.exe",
+                      "name":  "pe-sieve",
+                      "version":  "latest",
+                      "note":  "内存 dump"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\systeminformer\\amd64\\SystemInformer.exe",
+                      "name":  "systeminformer",
+                      "version":  "4.0.26241",
+                      "note":  ""
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\procmon\\Procmon64.exe",
+                      "name":  "procmon",
+                      "version":  "latest",
+                      "note":  "Sysinternals"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\procexp\\procexp64.exe",
+                      "name":  "procexp",
+                      "version":  "latest",
+                      "note":  "Sysinternals"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\netron\\Netron.exe",
+                      "name":  "netron",
+                      "version":  "9.3.4",
+                      "note":  ""
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\renderdoc\\PFiles\\RenderDoc\\qrenderdoc.exe",
+                      "name":  "renderdoc",
+                      "version":  "1.47",
+                      "note":  "管理安装解包"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\7zr.exe",
+                      "name":  "7zr",
+                      "version":  "26.04",
+                      "note":  ""
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\platform-tools\\platform-tools\\adb.exe",
+                      "name":  "platform-tools",
+                      "version":  "latest",
+                      "note":  "adb/fastboot"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\scrcpy\\scrcpy-win64-v5.0.1\\scrcpy.exe",
+                      "name":  "scrcpy",
+                      "version":  "5.0.1",
+                      "note":  ""
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\frida-server\\frida-server-17.25.2-android-arm64",
+                      "name":  "frida-server",
+                      "version":  "17.25.2",
+                      "note":  "需 push 到设备 /data/local/tmp"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\apps\\magisk\\magisk.apk",
+                      "name":  "magisk",
+                      "version":  "latest",
+                      "note":  "设备侧安装"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\npm\\node_modules\\.bin\\mcp-inspector.cmd",
+                      "name":  "mcp-inspector",
+                      "version":  "latest",
+                      "note":  "MCP 工具枚举"
+                  },
+                  {
+                      "status":  "ok",
+                      "path":  "d:\\programss\\REA\\tools\\npm\\node_modules\\playwright",
+                      "name":  "playwright",
+                      "version":  "latest",
+                      "note":  "不下载浏览器，使用 channel=chrome"
+                  }
+              ],
+    "manual":  [
+                   "Wireshark + Npcap（需管理员装驱动）",
+                   "pycdc（需 MSVC/CMake 编译，暂用 xdis）",
+                   "capa / FLOSS",
+                   "diaphora",
+                   "unidbg",
+                   "HxD（ImHex 已替代）",
+                   "IDA Pro/JEB"
+               ]
+}

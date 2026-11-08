@@ -1,0 +1,51 @@
+# 依赖与运行环境（体积大、可由安装脚本重建）
+app/backend/.venv/
+app/frontend/node_modules/
+app/frontend/dist/
+app/third_party/
+app/models/
+app/data/
+tools/apps/
+tools/downloads/
+tools/pyenv/
+tools/npm/
+tools/install.log
+**/__pycache__/
+*.pyc
+
+# 原版客户端与取证产物（含专有二进制、解密资源、反编译代码、抓包/内存转储，不随仓库分发）
+像素蛋糕/
+exports/
+REA/exports/
+REA/artifacts/
+.screenshots/
+
+# 二进制与大体量文件
+*.rcc
+*.rdc
+*.dmp
+*.bin
+*.jsonl
+*.apk
+*.dex
+*.so
+*.dll
+*.exe
+*.safetensors
+*.ckpt
+*.pt
+*.onnx
+*.tif
+*.CR3
+*.cr3
+*.JPG
+*.jpg
+*.jpeg
+*.png
+
+# 本地配置与临时文件
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db

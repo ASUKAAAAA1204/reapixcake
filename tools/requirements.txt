@@ -1,0 +1,19 @@
+# 像素蛋糕 REA 工具链依赖（工作区隔离环境）
+pefile
+lief
+capstone
+pyelftools
+kaitaistruct
+androguard
+frida
+frida-tools
+mitmproxy
+requests
+pycryptodome
+numpy
+opencv-python
+pillow
+rawpy
+colour-science
+imagehash
+xdis
