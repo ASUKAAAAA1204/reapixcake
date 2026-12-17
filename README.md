@@ -1,6 +1,8 @@
-# REA · 分析报告与架构资料
+# REA · PixCake 图像处理架构研究
 
-[阅读分析报告](REA/report.md)　·　[打开架构图](REA/arch/overview.svg)　·　[查看 Mermaid 源文件](REA/arch/overview.mmd)
+围绕 PixCake 10.1.0-271，从进程与模块组成一路追踪到资源格式和图像效果管线。六组研究问题共用一份证据索引，配套 SVG 架构图和可编辑的 Mermaid 图源。
+
+[阅读研究报告](REA/report.md) · [打开架构图](REA/arch/overview.svg) · [查看图源](REA/arch/overview.mmd)
 
 ## 阅读顺序
 
@@ -10,4 +12,4 @@
 | 组件之间的关系 | 放大 SVG，对照图中节点回看报告 |
 | 图示的修改记录 | 比较 Mermaid 文本的版本差异，而非仅比较图片 |
 
-图示用于索引报告，不代表独立验证。更新结构图时请同步维护图源与导出文件，避免正文引用过期的节点名。
+维护顺序：更新报告中的观察记录 → 修改 Mermaid 节点和连线 → 导出 SVG，保持正文、图源和预览一致。
